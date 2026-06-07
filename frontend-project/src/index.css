@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body{
+    @apply bg-gray-50
+}
+.input{
+    @apply bg-gray-50 p-2 mt-3
+}
+.btn{
+    @apply p-1.5 text-sm rounded-sm font-bold cursor-pointer  text-white
+}
